@@ -12,7 +12,7 @@ The model is not the point. Learning to work with an agent, git, and real data i
 ## Setup
 
 1. R + RStudio, git, a GitHub account.
-2. Clone this repo.
+2. Open this folder as an RStudio project.
 3. Install a coding agent in RStudio — Claude Code, Copilot, Positron, Cursor. Your choice.
 
 **Rule:** one step at a time. Read every line it writes. If you can't explain the script
