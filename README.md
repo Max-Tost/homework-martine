@@ -15,8 +15,8 @@ The model is not the point. Learning to work with an agent, git, and real data i
 2. Open this folder as an RStudio project.
 3. Install a coding agent in RStudio — Claude Code, Copilot, Positron, Cursor. Your choice.
 
-**Rule:** one step at a time. Read every line it writes. If you can't explain the script
-to me afterwards, it didn't work — even if it runs.
+One step at a time, and read every line it writes. Code you can't explain isn't yours
+yet — that's the only thing worth being strict about.
 
 ---
 
@@ -43,7 +43,7 @@ separate — for *both* splits.
 
 ---
 
-## Answer in writing (`output/`)
+## Worth thinking about
 
 1. Which split looks better, and which one is honest?
 2. Predict "no blocker" for everything — what's your accuracy? So what's accuracy worth here?
@@ -51,10 +51,8 @@ separate — for *both* splits.
 
 ---
 
-## Bring to our meeting
+Layout: `R/` scripts · `data/` untracked · `output/` results. Commit as you go.
 
-Scripts, both sets of metrics, the three answers, and a list of what broke.
-The list of what broke is the useful part.
-
-Layout: `R/` scripts · `data/` untracked · `output/` results.
-Commit as you go. Ask me when you're stuck — stuck is normal.
+Ping me anytime — when something breaks, when an answer surprises you, or when you just
+want to talk through the results. Getting stuck is the normal state of this work, and the
+interesting conversations usually start there.
